@@ -90,7 +90,6 @@ body {
     border-radius: 4px;
     cursor: pointer;
     font-size: 16px;
-    font-family: 'Nunito', sans-serif;
     font-weight: bold;
 }
 
@@ -145,20 +144,23 @@ body {
 }
 
 #endMessage {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 36px;
-    font-weight: bold;
-    color: #2E9DF7;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-    display: none; /* Hidden by default */
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+
+  font-size: 22px;
+  font-weight: 800;
+  color: #111;
+
+  background: transparent;
+  padding: 0;
+  border: none;
+
+  pointer-events: none;
 }
 
-#endMessage:not(:empty) {
-    display: block;
-}
 
 @keyframes dropFall {
     from {
@@ -173,11 +175,61 @@ body {
     display: flex;
     justify-content: center;
     padding: 10px 0;
+    gap: 25px;
 }
 
 .game-footer img {
     height: 40px;
     object-fit: contain;
+}
+
+.game-footer a {
+    color: #333;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 14px;
+    background-color: #FFC907;
+    border: 2px solid #333;
+    border-radius: 4px;
+}
+
+.game-footer a:hover {
+    color: white;
+    background-color: #2E9DF7;
+    border: 2px solid #2E9DF7;
+}
+
+.difficulty-panel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.difficulty-label {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.diff-btn {
+    padding: 8px 16px;
+    background-color: white;
+    color: #333;
+    border: 2px solid #333;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Raleway', sans-serif;
+    font-weight: bold;
+}
+
+.diff-btn:hover {
+    background-color: #FFC907;
+}
+
+.diff-btn.active {
+    background-color: #FFC907;
+    border-color: #FFC907;
 }
 
 @media (max-width: 850px) {

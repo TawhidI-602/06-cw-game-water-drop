@@ -13,6 +13,14 @@
     <div class="game-wrapper">
         <h1 class="game-title">Water Drop</h1>
         <p class="game-tagline">Catch the good drops, avoid the bad ones!</p>
+        
+        <div class="difficulty-panel">
+            <span class = "difficulty-label">Difficulty:</span>
+            <button class="diff-btn" id="btn-easy" onclick="setDifficulty('easy')">Easy</button>
+            <button class="diff-btn active" id="btn-medium" onclick="setDifficulty('medium')">Medium</button>
+            <button class="diff-btn" id="btn-hard" onclick="setDifficulty('hard')">Hard</button>
+        </div>
+
         <div class="score-panel">
             <div class="score">Score: <span id="score">0</span></div>
             <div class="timer">Time: <span id="timer">30</span>s</div>
@@ -26,6 +34,8 @@
 
     <div class="game-footer">
         <img src="img/cw_logo-horizontal.png" alt="charity: water logo">
+        <a href="https://www.charitywater.org" target="_blank">Visit charity: water</a>
+        <a href="https://www.charitywater.org/donate" target="_blank">Donate Now</a>
     </div>
 
   </div>
